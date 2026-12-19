@@ -9,20 +9,76 @@ We believe in the Holy Spirit, the holy universal church, the fellowship of beli
 the forgiveness of sins, the resurrection of the body, and everlasting life in Christ. Amen.`;
 
 const articles = [
-  `We believe there is but one living and true God, everlasting, of infinite power, wisdom and goodness; Maker and Preserver of all things, both visible and invisible. And in the unity of this Godhead, there are three Persons of one substance of eternal being, and equal in holiness, justice, wisdom, power, and dignity; the Father, the Son, and the Holy Ghost.`,
-  `We believe that the Son, who is the Word of the Father, the very and eternal God, of one substance with the Father, took man's nature in the womb of the blessed virgin; so that two whole and perfect natures, that is to say, the Godhead and the manhood were joined together in one Person, never to be divided, whereof is one Christ, very God and perfect man, who actually suffered, was crucified, dead, and buried, to reconcile the Father to us, and to make atonement, not only for our actual guilt, but also for original sin.`,
-  `We believe that Christ did truly rise again from the dead, and took again His body, with all things appertaining to the perfections of man's nature, and ascended into heaven and there sits until He shall return to judge all men at the last day.`,
-  `We believe the Holy Ghost, proceeding from the Father and the Son, is of one substance, majesty and glory with the Father and the Son, very and eternal God.`,
-  `We believe in the verbal and plenary inspiration of the Holy Scriptures, known as the Bible, composed of sixty-six books and divided into two departments, Old and New Testaments. We believe the Bible is the Word of God, the full and complete revelation of the plan and history of redemption.`,
-  `We believe that eternal life with God in heaven is a portion of the reward of the finally righteous; and that everlasting banishment from the presence of the Lord and unending torture in hell are the wages of the persistently wicked (Matthew 25:46; Psalm 9:17; Revelation 21:7, 8).`,
-  `We believe that Jesus Christ shed His blood for the remission of sins that are past, for the regeneration of penitent sinners, and for salvation from sin and from sinning (Romans 3:25; 1 John 3:5-10; Ephesians 2:1-10).`,
-  `We believe, teach and firmly maintain the scriptural doctrine of justification by faith alone (Romans 5:1).`,
-  `We believe that Jesus Christ shed His blood for the complete cleansing of the justified believer from all indwelling sin and from its pollution, subsequent to regeneration (1 John 1:7-9).`,
-  `We believe in sanctification. While sanctification is initiated in regeneration and consummated in glorification, we believe it includes a definite, instantaneous work of grace achieved by faith subsequent to regeneration (Acts 26:18; 1 John 1:9). Sanctification delivers from the power and dominion of sin. It is followed by lifelong growth in grace and knowledge of our Lord and Savior Jesus Christ (2 Corinthians 4:16; 2 Peter 3:18).`,
-  `We believe that the Pentecostal baptism of the Holy Ghost and fire is obtainable by a definite act of appropriating faith on the part of the fully cleansed believer, and the initial evidence of the reception of this experience is speaking with other tongues as the Spirit gives utterance (Luke 11:13; Acts 1:5; 2:1-4; 8:17; 10:44-46; 19:6).`,
-  `We believe in divine healing as in the atonement (Isaiah 53:4, 5; Matthew 8:16, 17; Mark 16:14-18; James 5:14-16; Exodus 15:26).`,
-  `We believe in the imminent, personal, premillennial second coming of our Lord Jesus Christ (1 Thessalonians 4:15-17; Titus 2:13; 2 Peter 3:10-14; Matthew 24:29-44), and love and wait for His appearing (2 Timothy 4:8).`,
-  `We believe it is the responsibility of every believer to dedicate his life to carrying out the work of the Great Commission (Matthew 28:18-20; Mark 16:15-20; Acts 1:8).`,
+  {
+    title: 'Belief in God',
+    text: `We believe in one Triune God, eternally existing in three Persons: the Father, the Son, and the Holy Spirit. These three are co-equal, co-eternal, and one in essence, power, and glory.`,
+    references: 'Deuteronomy 6:4; Matthew 28:19; 2 Corinthians 13:14.',
+  },
+  {
+    title: 'The Authority of the Scriptures',
+    text: `We believe that the Holy Bible, consisting of the sixty-six (66) books of the Old and New Testaments, is the inspired, infallible, and authoritative Word of God. We believe that holy men of God wrote the Scriptures under the inspiration and guidance of the Holy Spirit. As the God-breathed Word, the Bible is the supreme and final authority for faith, doctrine, conduct, and Christian living.`,
+    references: '2 Timothy 3:16-17; 2 Peter 1:20-21; Psalm 119:105; Hebrews 4:12.',
+  },
+  {
+    title: 'The Divinity of Jesus Christ',
+    text: `We believe that Jesus Christ is the eternal Son of God, fully God and fully man. He was conceived by the Holy Spirit, born of the Virgin Mary, lived a sinless life, performed miracles, revealed the Father, and fulfilled God's plan of redemption for humanity.`,
+    references: 'Isaiah 7:14; Matthew 1:23; John 1:1, 14; Colossians 2:9; Hebrews 4:15.',
+  },
+  {
+    title: 'The Crucifixion and Resurrection',
+    text: `We believe that Jesus Christ died on the cross as the atoning sacrifice for our sins and rose bodily from the dead on the third day, securing victory over sin and death. We believe that He is the only mediator between God and humanity and the source of eternal life for all who believe in Him.`,
+    references: 'Isaiah 53:5-6; Matthew 28:5-7; Romans 5:8; 1 Corinthians 15:3-4; 1 Timothy 2:5.',
+  },
+  {
+    title: 'Salvation by Grace',
+    text: `We believe that salvation is the free gift of God, received by grace through faith in Jesus Christ. Salvation cannot be earned through human effort or good works but is granted to all who place their trust in Christ as Lord and Saviour.`,
+    references: 'John 3:16; Romans 10:9-10; Ephesians 2:8-9; Titus 3:5.',
+  },
+  {
+    title: 'Repentance',
+    text: `We believe that repentance is a sincere turning away from sin and turning to God through faith in the Lord Jesus Christ. Repentance is essential for salvation and is evidenced by a transformed life and ongoing obedience to God's Word.`,
+    references: 'Mark 1:15; Acts 2:38; Acts 3:19; 2 Corinthians 7:10.',
+  },
+  {
+    title: 'Water Baptism',
+    text: `We believe that water baptism by full immersion is an act of obedience to Jesus Christ and a public declaration of repentance, faith, and identification with His death, burial, and resurrection. Candidates for baptism must have personally accepted Jesus Christ as Lord and Saviour and demonstrate a clear understanding of the Gospel and the significance of baptism.`,
+    references: 'Matthew 28:19-20; Mark 16:16; Acts 2:38-41; Acts 8:36-38; Romans 6:3-4; Colossians 2:12.',
+  },
+  {
+    title: 'Baptism in the Holy Spirit',
+    text: `We believe in the baptism in the Holy Spirit as a distinct empowering work of God for believers, enabling them for effective Christian living, witness, and ministry. This experience is received by faith and is accompanied by the operation of the Holy Spirit according to God's will.`,
+    references: 'Matthew 3:11; Acts 1:8; Acts 2:1-4; Acts 10:44-46; Acts 19:1-6.',
+  },
+  {
+    title: 'Spiritual Gifts',
+    text: `We believe that the Holy Spirit distributes spiritual gifts to believers according to His sovereign will for the edification of the Church, the work of ministry, and the advancement of God's Kingdom. Believers are encouraged to exercise their gifts in love and in accordance with biblical principles.`,
+    references: '1 Corinthians 12:7-11; Romans 12:6-8; Ephesians 4:11-13; 1 Peter 4:10-11.',
+  },
+  {
+    title: 'Holy Communion',
+    text: `We believe that Holy Communion is a sacred ordinance instituted by Jesus Christ. By partaking of the bread and the cup, believers remember His body broken for us and His blood shed for the forgiveness of sins. Through faith in His finished work on the cross, we receive salvation and proclaim His death until He comes again.`,
+    references: 'Matthew 26:26-28; Luke 22:19-20; 1 Corinthians 11:23-26.',
+  },
+  {
+    title: 'The Church',
+    text: `We believe that the Church is the Body of Christ on earth, consisting of all believers who have accepted Jesus Christ as Lord and Saviour. The Church is called to worship God, proclaim the Gospel, make disciples, uphold biblical truth, and minister to the spiritual and practical needs of people through the power of the Holy Spirit.`,
+    references: 'Matthew 28:18-20; Acts 2:42-47; 1 Corinthians 12:12-27; Ephesians 4:11-16.',
+  },
+  {
+    title: 'The Second Coming of Christ',
+    text: `We believe that Jesus Christ will personally and visibly return in glory to judge the living and the dead and to establish His everlasting Kingdom. This future event, known as the Second Coming, is the blessed hope of all believers and calls us to live in faithfulness and readiness.`,
+    references: 'Matthew 24:30-31; Acts 1:11; 1 Thessalonians 4:16-17; Titus 2:13; Revelation 22:12.',
+  },
+  {
+    title: 'Eternal Destiny',
+    text: `We believe that God desires to save, heal, restore, and transform people through His grace. We believe that every person will spend eternity either in Heaven or in Hell, and that each person's eternal destiny is determined by their response to the Lord Jesus Christ.`,
+    references: 'John 3:16-18; John 14:6; Matthew 25:46; Romans 6:23; Revelation 20:11-15; Revelation 21:1-4.',
+  },
+  {
+    title: 'The Purpose of Life',
+    text: `We believe that Jesus Christ commissioned His Church before His ascension into heaven to preach the Gospel, make disciples of all nations, baptize believers, and teach them to observe all that He commanded. We believe that the Church is called to prepare believers for the coming of the Lord Jesus Christ.`,
+    references: 'Matthew 28:18-20; Mark 16:15; Acts 1:8; Ephesians 4:11-13; Titus 2:13; Revelation 19:7.',
+  },
 ];
 
 export default function ArticlesOfFaith() {
@@ -42,12 +98,20 @@ export default function ArticlesOfFaith() {
       <section className="section-container bg-surface">
         <div className="max-w-4xl mx-auto space-y-6">
           <h2 className="section-title">Articles of Faith</h2>
-          {articles.map((text, index) => (
-            <div key={index} className="flex gap-4">
+          {articles.map((article, index) => (
+            <div key={article.title} className="flex gap-4">
               <span className="font-serif font-bold text-2xl text-primary-600 flex-shrink-0">
                 {index + 1}.
               </span>
-              <p className="text-gray-600">{text}</p>
+              <div>
+                <h3 className="font-serif font-bold text-lg text-secondary-700 mb-1">
+                  {article.title}
+                </h3>
+                <p className="text-gray-600">{article.text}</p>
+                <p className="text-sm text-gray-400 italic mt-2">
+                  Scripture References: {article.references}
+                </p>
+              </div>
             </div>
           ))}
         </div>
