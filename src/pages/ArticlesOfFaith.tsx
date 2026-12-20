@@ -1,13 +1,3 @@
-const declarationOfFaith = `We believe in God the Father Almighty, the Creator of heaven and earth.
-We believe in Jesus Christ, His only Son, our Lord conceived by the Holy Spirit,
-born of the Virgin Mary, who suffered for us under Pontius Pilate,
-was crucified, died, and was buried, and descended to the place of the departed.
-On the third day He rose again in victory, ascended into heaven,
-and now reigns at the right hand of God the Father Almighty.
-He will return to judge the living and the dead.
-We believe in the Holy Spirit, the holy universal church, the fellowship of believers,
-the forgiveness of sins, the resurrection of the body, and everlasting life in Christ. Amen.`;
-
 const articles = [
   {
     title: 'Belief in God',
@@ -87,11 +77,7 @@ export default function ArticlesOfFaith() {
       <section className="bg-gradient-to-r from-primary-600 to-primary-800 text-white py-16 text-center">
         <div className="container mx-auto px-4">
           <h1 className="text-4xl md:text-6xl font-bold font-serif mb-4">Philadelphia Declaration</h1>
-          <p className="text-lg md:text-2xl text-gray-100 mb-12">What we believe, as revealed in God's Word</p>
-
-          <div className="max-w-3xl mx-auto">
-            <p className="text-gray-100 italic whitespace-pre-line">{declarationOfFaith}</p>
-          </div>
+          <p className="text-lg md:text-2xl text-gray-100">What we believe, as revealed in God's Word</p>
         </div>
       </section>
 
